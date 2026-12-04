@@ -1,0 +1,23 @@
+# 本地工具链（JDK、rea-agents、JADX JAR），体积大且可重新下载
+tools/
+
+# 反编译原始产物（受原软件版权保护，不入库）
+decompile/raw/
+
+# 原始安装包
+*.apk
+*.aab
+*.jar
+
+# Gradle / Android 构建产物
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# 系统与编辑器临时文件
+.DS_Store
+Thumbs.db
+*.log
