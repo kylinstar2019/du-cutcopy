@@ -1,0 +1,8 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+# 仓库根 .gitignore 的 *.jar 会误伤 Wrapper 必需文件
+!gradle/wrapper/gradle-wrapper.jar
