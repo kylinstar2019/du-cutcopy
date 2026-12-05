@@ -12,6 +12,7 @@ class TeleprompterApplication : Application() {
 
   override fun onCreate() {
     super.onCreate()
+    KRImageAdapter.init(this)
     setupKuiklyAdapters()
   }
 
